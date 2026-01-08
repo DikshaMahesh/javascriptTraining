@@ -12,5 +12,5 @@ console.log("Age:" +age);
 let active="true";
 console.log('Active:'+ active);
 const role ="tester";
-console.log('Role:'+role);
+console.log('Role:'+role); diksha
 
